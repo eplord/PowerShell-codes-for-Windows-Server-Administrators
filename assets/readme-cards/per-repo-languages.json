@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-03T04:32:11Z",
+  "generatedAtUtc": "2026-12-04T03:42:53Z",
   "user": "eplord",
   "method": "github-linguist-bytes",
   "excludedRepos": [],
@@ -134,6 +134,16 @@
       "CSS": 7553,
       "Lua": 5156,
       "JavaScript": 689
+    },
+    "dotfiles-AndreasBackx": {
+      "Shell": 38629,
+      "Python": 32868,
+      "Nushell": 18787,
+      "JavaScript": 13022,
+      "Lua": 9884,
+      "SCSS": 1980,
+      "Xonsh": 30,
+      "Elvish": 28
     },
     "DockerVPN": {
       "Shell": 1081,
