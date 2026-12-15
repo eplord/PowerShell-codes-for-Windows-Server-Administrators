@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-14T03:43:46Z",
+  "generatedAtUtc": "2026-12-15T03:45:20Z",
   "user": "eplord",
   "method": "github-linguist-bytes",
   "excludedRepos": [],
@@ -112,6 +112,10 @@
       "Scheme": 3807,
       "MATLAB": 335,
       "Ruby": 334
+    },
+    "freswinstallutils": {
+      "PowerShell": 39159,
+      "Batchfile": 11182
     },
     "Fresh-Script-Lite": {
       "PowerShell": 93481,
