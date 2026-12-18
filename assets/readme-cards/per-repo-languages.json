@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-17T02:51:07Z",
+  "generatedAtUtc": "2026-12-18T02:52:03Z",
   "user": "eplord",
   "method": "github-linguist-bytes",
   "excludedRepos": [],
@@ -152,6 +152,9 @@
     "DockerVPN": {
       "Shell": 1081,
       "Python": 528
+    },
+    "docker-tor-over-nordvpn": {
+      "Shell": 3224
     },
     "dev-env-setup-justinsantoro": {
       "PowerShell": 18142,
