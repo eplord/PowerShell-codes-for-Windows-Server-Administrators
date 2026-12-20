@@ -1,11 +1,17 @@
 {
-  "generatedAtUtc": "2026-12-19T02:48:45Z",
+  "generatedAtUtc": "2026-12-20T02:46:13Z",
   "user": "eplord",
   "method": "github-linguist-bytes",
   "excludedRepos": [],
   "repos": {
     "YouTube-Downloader-Akeoott-Projects": {
       "Python": 41525
+    },
+    "wsl-dev-setup-lpsm-dev": {
+      "Shell": 27615,
+      "PowerShell": 802,
+      "Ruby": 137,
+      "HCL": 59
     },
     "WinKit": {
       "PowerShell": 42259,
